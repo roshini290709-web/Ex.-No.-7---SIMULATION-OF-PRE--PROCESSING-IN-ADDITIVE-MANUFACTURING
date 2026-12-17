@@ -1,5 +1,5 @@
 # Ex. No.  - SIMULATION OF PRE PROCESSING IN ADDITIVE MANUFACTURING
-### DATE: 
+### DATE: 17/12/2026
 ## AIM:
 ### To simulate the Pre Processing for 3D printing.
 
@@ -44,9 +44,15 @@
 ![123_3](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/ebb3a944-eeb0-45e8-9841-d58997840c54)
 
 ## Output:
+<img width="1051" height="512" alt="Screenshot 2026-12-17 214138" src="https://github.com/user-attachments/assets/540912e5-54c6-4670-bf7b-991a7ad9b3e6" />
+<img width="1042" height="500" alt="Screenshot 2026-12-17 214155" src="https://github.com/user-attachments/assets/56150313-6f75-451a-b7b9-c68fc390bac5" />
+<img width="1042" height="542" alt="Screenshot 2026-12-17 214205" src="https://github.com/user-attachments/assets/1d3d3e6d-6cb9-4df6-ac9b-30e2c43700b4" />
+<img width="1050" height="507" alt="Screenshot 2026-12-17 214217" src="https://github.com/user-attachments/assets/b037ce79-b9ca-481c-8214-dd02d30a1088" />
+<img width="1037" height="517" alt="Screenshot 2026-12-17 214226" src="https://github.com/user-attachments/assets/eb24170a-5938-4174-873a-d39ff0e104a7" />
 
-### Name:
-### Register Number:
+
+### Name: Roshini M 
+### Register Number: 26010166
 
 ## Result: 
 ### Thus the simulation on the Preprocessing in additive manufacturing is completed.
